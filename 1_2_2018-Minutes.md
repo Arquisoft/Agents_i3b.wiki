@@ -6,6 +6,7 @@ In this meeting we divided the teamwork in two parts, the documentation and the 
 Adrián was responsible of:
 
 * Refactor Participants view (section 9.3).
+* Refactor View (section 9.0).
 * Write the minutes.
 
 Víctor was responsible of :
