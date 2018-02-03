@@ -1,6 +1,6 @@
 # Minutes of first meeting
 ## Actions
-In this meeting we divided the teamwork in two parts, the documentation.
+In this meeting we divided the teamwork in two parts, the documentation and coding.
 
 ### 1. Documentation
 Adrián was responsible of:
@@ -18,6 +18,8 @@ Alfredo was responsible of :
 
 * Refactor Partcipants Requirements (section 2.2).
 * Refactor Authors section.
+
+### 2. Coding
 
 ## Participants
 * Adrián de Miguel Palacio
