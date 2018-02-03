@@ -17,3 +17,8 @@ Alfredo was responsible of :
 
 * Refactor Partcipants Requirements (section 2.2).
 * Refactor Authors section.
+
+## Participants
+* Adrián de Miguel Palacio
+* Víctor Repiso Menéndez
+* Alfredo Fuentes Martín
