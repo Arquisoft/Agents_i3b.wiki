@@ -5,13 +5,13 @@ In this meeting we divided the teamwork in two parts, the documentation and the 
 ### 1. Documentation
 Adrián was responsible of:
 
-Refactor Participants view (section 9.3).
-Write the minutes.
+* Refactor Participants view (section 9.3).
+* Write the minutes.
 Víctor was responsible of :
 
-Refactor Citizens List view (section 9.1).
-Review the introduction and goals (section 1).
+* Refactor Citizens List view (section 9.1).
+* Review the introduction and goals (section 1).
 Alfredo was responsible of :
 
-Refactor Partcipants Requirements (section 2.2).
-Refactor Author section (section 1).
+* Refactor Partcipants Requirements (section 2.2).
+* Refactor Authors section.
