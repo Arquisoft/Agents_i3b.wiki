@@ -1,6 +1,6 @@
 # Minutes of first meeting
 ## Actions
-In this meeting we divided the teamwork in two parts, the documentation and the coding.
+In this meeting we divided the teamwork in two parts, the documentation.
 
 ### 1. Documentation
 Adrián was responsible of:
