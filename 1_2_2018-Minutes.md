@@ -10,7 +10,7 @@ Adrián was responsible of:
 
 Víctor was responsible of :
 
-* Refactor Citizens List view (section 9.1).
+* Refactor Context view (section 9.1).
 * Review the introduction and goals (section 1).
 
 Alfredo was responsible of :
