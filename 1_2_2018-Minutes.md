@@ -7,10 +7,12 @@ Adrián was responsible of:
 
 * Refactor Participants view (section 9.3).
 * Write the minutes.
+
 Víctor was responsible of :
 
 * Refactor Citizens List view (section 9.1).
 * Review the introduction and goals (section 1).
+
 Alfredo was responsible of :
 
 * Refactor Partcipants Requirements (section 2.2).
