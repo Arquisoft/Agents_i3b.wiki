@@ -21,6 +21,17 @@ Alfredo was responsible of :
 
 ### 2. Coding
 
+Adrián was responsible of:
+
+* Refactor controllers packcage.
+* Refactor repository package.
+* Refactor tests.
+
+Alfredo was responsible of :
+
+* Refactor templates.
+* Refactor hello packcage.
+
 ## Participants
 * Adrián de Miguel Palacio
 * Víctor Repiso Menéndez
